@@ -1,1 +1,3 @@
 # etch-a-sketch
+A Project by Odin Project <br>
+This project is a browser-based sketchpad built as part of The Odin Project’s Foundations curriculum. The main objective was to dynamically manipulate the DOM using JavaScript, creating a customizable grid that allows users to "draw" by hovering over cells. Through this project, I strengthened my skills in event handling, dynamically generating elements, using CSS Grid and Flexbox for responsive layouts, and incorporating control elements like clear buttons and color selectors to enhance user interactivity.
